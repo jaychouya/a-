@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+requests
+akshare
+pandas
+python-dateutil

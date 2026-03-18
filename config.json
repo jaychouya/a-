@@ -1,0 +1,28 @@
+{
+  "secret_token": "change-me",
+  "tracked_topics": [
+    "低空经济",
+    "商业航天",
+    "机器人",
+    "算力",
+    "创新药"
+  ],
+  "news_refresh_seconds": 60,
+  "trading_news_max_age_minutes": 120,
+  "min_relevance_score": 75,
+  "min_signal_score": 72,
+  "trusted_sources": [
+    "证券时报",
+    "上海证券报",
+    "中国证券报",
+    "上证报",
+    "中证报",
+    "财联社",
+    "新华社",
+    "第一财经",
+    "财新",
+    "界面新闻",
+    "澎湃新闻",
+    "证券日报"
+  ]
+}
